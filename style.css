@@ -1,0 +1,129 @@
+:root {
+	font-family: "Lexend Deca", sans-serif;
+	color: white;
+}
+
+* {
+	margin: 0;
+	padding: 0;
+
+	box-sizing: border-box;
+}
+
+body {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+main {
+	width: 100%;
+
+	display: flex;
+	flex-direction: column;
+}
+.top {
+	background-color: #e28625;
+	padding: 64px 36px 24px 36px;
+	position: relative;
+	border-top-left-radius: 8px;
+	border-top-right-radius: 8px;
+	gap: 16px;
+	display: flex;
+	flex-direction: column;
+	gap: 18px;
+}
+.middle {
+	background-color: #006971;
+	padding: 64px 36px 24px 36px;
+	position: relative;
+	gap: 16px;
+	display: flex;
+	flex-direction: column;
+	gap: 18px;
+}
+.bottom {
+	background-color: #004140;
+	padding: 64px 36px 24px 36px;
+	position: relative;
+	border-bottom-left-radius: 8px;
+	border-bottom-right-radius: 8px;
+
+	gap: 16px;
+	display: flex;
+	flex-direction: column;
+	gap: 18px;
+}
+.oval {
+	background-color: black;
+	width: 40px;
+	height: 40px;
+	opacity: 20%;
+	border-radius: 999999px;
+	position: absolute;
+	bottom: 4px;
+}
+img {
+	position: absolute;
+	bottom: 12px;
+	left: 22px;
+}
+h1 {
+	font-family: "Big Shoulders", sans-serif !important;
+	font-weight: 700;
+	font-size: 40px;
+	letter-spacing: 0px;
+	line-height: 100%;
+}
+.relative {
+	position: relative;
+}
+button {
+	font-family: inherit;
+	background-color: #f2f2f2;
+	border: none;
+	padding: 12px;
+	width: max-content;
+	border-radius: 999999px;
+	border: solid 2px white;
+	width: 60%;
+}
+.button1 {
+	color: #e28625;
+}
+.button2 {
+	color: #006971;
+}
+.button3 {
+	color: #004140;
+}
+button:hover {
+	background-color: transparent;
+	color: white;
+	border: solid 2px white;
+}
+p {
+	opacity: 75%;
+}
+@media screen and (min-width: 1440px) {
+	body {
+		display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+	}
+	main {
+		display: flex;
+        flex-direction: row;
+	}
+    .top{
+        
+        border-bottom-left-radius: 8px;
+        border-top-left-radius: 8px;
+        border-top-right-radius: 0px;
+    }
+    .bottom{
+        border-bottom-left-radius: 0px;
+        border-bottom-right-radius: 8px;
+        border-top-right-radius: 8px;
+    }
+}
